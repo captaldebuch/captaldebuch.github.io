@@ -147,7 +147,7 @@
                 </div>
                 <div class="d-flex flex-wrap gap-2 mt-3">
                     <span class="badge bg-primary">ANR TSIA MELODY</span>
-                    <span class="badge bg-light text-dark">Updated 1 November 2026</span>
+                    <span class="badge bg-light text-dark">Updated 9 December 2026</span>
                     <span class="badge bg-success">Open-data policy</span>
                 </div>
                 <div class="mt-3">
@@ -181,7 +181,8 @@
                         <div class="d-flex justify-content-between align-items-center">
                             <span class="status-in-progress"><i class="bi bi-circle-fill small me-1"></i> Release engineering</span>
                         </div>
-                        <p class="small text-muted mt-2 mb-0">A 100-record OpenScore Lieder exemplar is public on Zenodo. The full HARMONIA v0.1 corpus remains under rights, metadata, duplicate, and format-validation review.</p>
+                        <p class="small text-muted mt-2 mb-0">A 100-record OpenScore Lieder exemplar is public on Zenodo. The larger v0.2 working catalogue remains under identity, rights, quality and duplicate review; its candidate counts are not released-work totals.</p>
+                        <p class="small text-muted mt-2 mb-0"><strong>Format maintenance:</strong> a November inspection found invalid ABC derivatives in exemplar version 1.0.0. Repair and conversion validation are pending; validated ABC coverage is not claimed.</p>
                     </div>
                     <ul class="list-unstyled small mb-0">
                         <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Repository prospecting implemented</li>
@@ -209,7 +210,7 @@
                         <i class="bi bi-rocket-takeoff-fill me-2"></i>Critical path
                     </h5>
                     <ul class="list-unstyled small">
-                        <li class="mb-2 fw-bold text-dark"><i class="bi bi-arrow-right-circle-fill text-primary me-2"></i>Freeze a rights-cleared v0.1 slice</li>
+                        <li class="mb-2 fw-bold text-dark"><i class="bi bi-arrow-right-circle-fill text-primary me-2"></i>Repair ABC derivatives and validate the next release</li>
                         <li class="mb-2 text-muted"><i class="bi bi-circle me-2"></i>Connect Crawl manifests to Forge</li>
                         <li class="mb-2 text-muted"><i class="bi bi-circle me-2"></i>Validate experimental MNX companions</li>
                         <li class="mb-2 text-muted"><i class="bi bi-circle me-2"></i>Resolve cross-source duplicate families</li>
@@ -249,6 +250,21 @@
         <div class="col-lg-8">
             <h4 class="fw-bold mb-4">Development Log</h4>
             <div class="log-container mb-5">
+                <div class="log-entry" id="december-2026-checkpoint">
+                    <span class="date-badge">December 9, 2026</span>
+                    <h5 class="fw-bold">From score observations to reviewed musical evidence</h5>
+                    <p>November work extended the analysis and transcription pilots. Analysis can export proposed sections to <a href="https://www.algomus.fr/dezrann/" target="_blank" rel="noopener noreferrer">Dezrann</a> for comparison with independent readings. Three Polifonia-inspired protocols examine harmonic explanations, melodic boundaries and source-supported historical claims. A separate open-analysis pilot has selected five openly licensed articles and five score files; expert-validated alignments remain to be produced.</p>
+                    <p><strong>Verdi OMR:</strong> a short Rigoletto orchestral passage has candidate transcriptions and a provisional consolidation for expert review. Passing MusicXML and timing checks does not establish musical fidelity. The Chinese-notation OMR collaboration remains at the scoping stage.</p>
+                    <p><strong>Score Chat:</strong> the Mac V1 and subsequent web work now document multiple generators, score versions and targeted editing. Web delivery evidence is separate from the Mac package. Independent musical evaluation and public desktop distribution checks remain open.</p>
+                    <p class="small text-muted mb-0">This checkpoint summarises dated project records; it is not a new qualification of the live services.</p>
+                </div>
+
+                <div class="log-entry" id="distill-poly-2026">
+                    <span class="date-badge">November 27, 2026</span>
+                    <h5 class="fw-bold">MELODY Distill and Poly: plans before training</h5>
+                    <p>MELODY Distill proposes learning structured piano-to-trio arrangement plans from textual feedback, with technical diagnostics and blinded musical assessment evaluated separately. Its Poly extension explores short polyphonic generation guided by musical plans. The first comparison is direct generation versus plan-guided generation at equal budget. These are research protocols: no training result or allocated compute is announced. NotaGen-X remains the frozen research comparator.</p>
+                </div>
+
                 <div class="log-entry">
                     <span class="date-badge">October 31, 2026</span>
                     <h5 class="fw-bold">Autumn research update</h5>
@@ -448,13 +464,13 @@
             <hr class="my-5">
 
             <h4 class="fw-bold mb-2" id="publications">Publications &amp; manuscripts</h4>
-            <p class="small text-muted mb-4">Status reviewed against project records on 31 October 2026. Dataset and software deposits are distinguished from journal articles; manuscript statuses reflect the latest recorded editorial evidence.</p>
+            <p class="small text-muted mb-4">Status reviewed against project records on 9 December 2026. Dataset and software deposits are distinguished from journal articles; manuscript statuses reflect the latest recorded editorial evidence.</p>
             <div class="row g-3 mb-4">
                 <div class="col-md-6">
                     <div class="card h-100 border-0 shadow-sm"><div class="card-body">
                         <span class="badge bg-success mb-3">Published dataset</span>
                         <h6 class="fw-bold">HARMONIA exemplar</h6>
-                        <p class="small text-muted mb-2">Version 1.0.0, published 2 September 2026: 100 OpenScore Lieder records with source files, derivatives and provenance documentation. This is an exemplar, not the full HARMONIA corpus.</p>
+                        <p class="small text-muted mb-2">Version 1.0.0, published 2 September 2026: 100 OpenScore Lieder records with source files and provenance documentation. ABC derivatives require repair, as noted above. This is an exemplar, not the full HARMONIA corpus.</p>
                         <a href="https://doi.org/10.5281/zenodo.22249530" target="_blank" rel="noopener noreferrer" class="small">Dataset DOI</a>
                     </div></div>
                 </div>
@@ -462,7 +478,7 @@
                     <div class="card h-100 border-0 shadow-sm"><div class="card-body">
                         <span class="badge bg-secondary mb-3">Author review · not submitted</span>
                         <h6 class="fw-bold">HARMONIA: data curation and provenance</h6>
-                        <p class="small text-muted mb-2">The Journal of Documentation manuscript examines evidence and release decisions for symbolic scores. Author review and source-specific checks remain. The quality-control technical report is a separate output in preparation.</p>
+                        <p class="small text-muted mb-2">The working-catalogue data paper is being prepared for a proposed Heritage submission, with complementary HAL and Zenodo metadata documentation. Source-specific checks and author review remain; no submission is recorded. Earlier Journal of Documentation planning is retained in the project history.</p>
 
                     </div></div>
                 </div>
@@ -476,17 +492,17 @@
                 </div>
                 <div class="col-md-6">
                     <div class="card h-100 border-0 shadow-sm"><div class="card-body">
-                        <span class="badge bg-secondary mb-3">Prepared · not submitted</span>
+                        <span class="badge bg-secondary mb-3">Retargeting · no active submission recorded</span>
                         <h6 class="fw-bold">The Graveyard of Notations</h6>
-                        <p class="small text-muted mb-2">A revised manuscript on digital music encoding, format loss and preservation was prepared for Humanities on 30 October. It is a conceptual and documentary study; its synthetic examples are not a converter-performance benchmark.</p>
+                        <p class="small text-muted mb-2">The Humanities route is closed. A Fontes Artis Musicae package was prepared on 9 November and awaits author review and sending. The article is a conceptual and documentary study of encoding and preservation; its synthetic examples are not a converter-performance benchmark.</p>
 
                     </div></div>
                 </div>
                 <div class="col-md-6">
                     <div class="card h-100 border-0 shadow-sm"><div class="card-body">
-                        <span class="badge bg-primary mb-3">Proposal accepted</span>
+                        <span class="badge bg-primary mb-3">Chapter uploaded · submission unconfirmed</span>
                         <h6 class="fw-bold">Explainable AI for Cultural Heritage Music Corpora</h6>
-                        <p class="small text-muted mb-2">IntechOpen invited a full chapter following proposal acceptance recorded in September. The full manuscript is due 4 December 2026 and still requires submission and review. The chapter itself is not yet accepted or published.</p>
+                        <p class="small text-muted mb-2">Following proposal acceptance, the revised chapter and figures were uploaded to IntechOpen on 5 December. Final submission and a deadline extension are not recorded. The chapter is not yet accepted or published.</p>
 
                     </div></div>
                 </div>
@@ -495,8 +511,8 @@
                 <h5 class="h6 fw-bold">Related research · historical music lexicography</h5>
                 <p class="small text-muted">The Lexicon C19 work belongs to the wider musicology/DH portfolio and is listed separately from the core MELODY outputs.</p>
                 <ul class="small mb-2">
-                    <li><strong>A Multilingual Corpus of Historical Music Lexicography from the Long Nineteenth Century</strong> — <em>Data</em>: accepted 18 September 2026 according to the received production proofs. Final article DOI and publication date are not yet confirmed in the project record.</li>
-                    <li><strong>What historical music dictionaries become as data</strong> — <em>Heritage</em>: submitted; no acceptance recorded.</li>
+                    <li><strong>A Multilingual Corpus of Historical Music Lexicography from the Long Nineteenth Century</strong> — <em>Data</em>: published 12 November 2026, 11(11), 302. <a href="https://doi.org/10.3390/data11110302" target="_blank" rel="noopener noreferrer">Article DOI</a>.</li>
+                    <li><strong>Recoverability as Evidence: How Digitisation Constructs Long Nineteenth-Century Music Lexicography as Data</strong> — <em>Heritage</em>: revision resubmitted 29 November 2026; awaiting editorial assessment.</li>
                 </ul>
                 <a href="https://doi.org/10.5281/zenodo.22207277" target="_blank" rel="noopener noreferrer" class="small">Published supporting dataset · Lexicon C19 v3.2.1</a>
             </div></div>
